@@ -77,6 +77,3 @@ jobs:
       # 呼叫端的權限是被呼叫 job 的**上限**，所以這裡要給到聯集。
       # CodeQL 與 Trivy 上傳 SARIF 要 security-events: write。
       security-events: write
-    # 本倉庫的掃描不需要任何 secret，但呼叫端不宣告的話被呼叫端一個都拿不到，
-    # 而形狀要與其餘十二個倉庫一致。
-    secrets: inherit
